@@ -18,9 +18,20 @@ const nextConfig: NextConfig = {
     ];
   },
 
-  // 重定向 RSS feed 常见路径
+  // 重定向旧随机域名到主域名，以及 RSS feed 常见路径
   async redirects() {
     return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "blog-flax-six-54.vercel.app",
+          },
+        ],
+        destination: "https://wangc-blog.vercel.app/:path*",
+        permanent: true,
+      },
       {
         source: "/feed.xml",
         destination: "/rss.xml",
