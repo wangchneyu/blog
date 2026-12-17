@@ -14,10 +14,10 @@ export const site = {
 
   /** 站点描述：用于 SEO 与分享卡片，控制在 100 字内 */
   description:
-    "wangc，河北师范大学软件工程本科生，AI Agent 工作者（主力 Python / Java），同时基于 PyTorch 研究不完备多视图聚类（IMVC，ICLR 2027 在审，IEEE VCIP 审稿人）。",
+    "wangc，河北师范大学软件工程本科生，AI Agent 工作者（主力 Python / Java），同时基于 PyTorch 研究不完备多视图聚类（IMVC，ICLR 2027 录用，IEEE VCIP 审稿人）。",
 
   /** 事实速览 */
-  proofs: ["AI Agent 工作者", "IMVC · ICLR 2027 在审", "IEEE VCIP 审稿人"],
+  proofs: ["AI Agent 工作者", "IMVC · ICLR 2027 录用", "IEEE VCIP 审稿人"],
 
   /** 技术栈 */
   stack: ["AI Agent", "Python", "Java", "PyTorch"],

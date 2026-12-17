@@ -46,7 +46,7 @@ export default function Projects() {
         <h1 className={styles.title}>项目作品集</h1>
         <p className={styles.researchLead}>
           主力方向：<strong>AI Agent</strong> 工程落地（Python / Java） · 科研方向：
-          <strong>不完备多视图聚类</strong>（IMVC · PyTorch · ICLR 2027 在审） —— 共收录{" "}
+          <strong>不完备多视图聚类</strong>（IMVC · PyTorch · ICLR 2027 录用） —— 共收录{" "}
           {projects.length} 个工程与竞赛项目。
         </p>
       </header>

@@ -11,9 +11,9 @@ export const metadata: Metadata = {
 
 const MILESTONES = [
   {
-    badge: "进行中",
-    title: "ICLR 2027 · 不完备多视图聚类（IMVC）论文在审",
-    detail: "CCF-A 类国际会议，围绕缺失视图下的表征补全与聚类一致性开展研究。",
+    badge: "2026.12",
+    title: "ICLR 2027 · 不完备多视图聚类（IMVC）论文录用",
+    detail: "CCF-A 类国际会议录用，围绕缺失视图下的表征补全与聚类一致性开展研究。",
     active: true,
   },
   {
